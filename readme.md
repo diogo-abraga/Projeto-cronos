@@ -21,8 +21,9 @@ O objetivo é atingir 100% de sabedoria ao responder corretamente 25 questões q
 - **Educativo**: Conteúdo totalmente alinhado às diretrizes da BNCC para o 6º ano do Ensino Fundamental.
 
 ## 📸 Preview do Layout
+<img width="1920" height="1080" alt="Screenshot 2026-03-25 130103" src="https://github.com/user-attachments/assets/92eae0e9-44f1-47a2-85fc-66d90178c4fa" />
 
 
 ## 🏁 Como executar o projeto
-1.O repositório:
+1.O repositório: https://diogo-abraga.github.io/Projeto-cronos/****
    
