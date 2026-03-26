@@ -24,5 +24,5 @@ O objetivo é atingir 100% de sabedoria ao responder corretamente 25 questões q
 
 
 ## 🏁 Como executar o projeto
-1.O repositório:
+
    
