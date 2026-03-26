@@ -1,167 +1,170 @@
+// --- BANCO DE DADOS DAS ERAS ---
 const gameDatabase = {
-    "Pré-História (2,5 milhões a.C. – 4000 a.C)": {
-        intro: "Curiosidade:As primeiras agulhas de costura foram inventadas há 20 mil anos, feitas de ossos de animais ",
+    "Pré-História": {
+        intro: "As cavernas eram os primeiros álbuns de fotos da humanidade!",
         perguntas: [
-            { q: "1.Durante o período Paleolítico, os grupos humanos não possuíam habitação fixa e deslocavam-se constantemente em busca de alimentos. Como é chamado esse modo de vida?", a: ["Urbanismo", "Nomandismo", "Sedentarismo", "Feudalismo"], c: 1, e: "O nomadismo define o estilo de vida de grupos que se mudam com frequência para caçar e coletar recursos naturais. " },
-            { q: "2. A 'Revolução Neolítica' foi um marco na história da humanidade. Qual foi a principal transformação ocorrida nesse período?", a: ["Descoberta do Fogo", "O desenvolvimentoda agricultura e domesticação de animais.", "A invenção de Escrita Cuneiforme", "A Criação de Máquinas a vapor"], c: 1, e: "Essas práticas permitiram que o ser humano produzisse o próprio alimento e se fixasse em um lugar" },
-            { q: "3. As pinturas feitas em paredes de cavernas são fontes históricas fundamentais para o estudo da Pré-História. Qual o nome dado a esse tipo de registro?", a: ["Arte Pré-Histórica", "Hierogrifos", "Pinturas Ruprestes", "Pinturas de Caverna"], c: 2, e: "As pinturas rupestres são gravuras ou desenhos feitos em rochas por povos pré-histórico" },
-            { q: "4. Durante o Paleolítico, os grupos humanos produziam instrumentos essenciais para a caça e a coleta. Quais eram as principais matérias-primas utilizadas na fabricação dessas ferramentas?", a: ["Ferro", "Plástico", "Pedra Lascada", "Aço"], c: 2, e: "Na construção das ferramentas eram se utilizadas lascas de Pedras por isso o periodo ficou conhecido como: Idade da Pedra Lascada." },
-            { q: "5. Qual destas atividades permitiu aos seres humanos do Neolítico abandonarem o nomadismo?", a: ["Descoberta do Fogo", "Revolução Agricula", "Zonas de Caça", "Comercio entre Tribos"], c: 1, e: "Com a Agricultura e a Domesticação de animais permitiu fixar moradia." }
+            { q: "Como se chamavam as pinturas em cavernas?", a: ["Grafite", "Rupestres", "Óleo", "Digital"], c: "Rupestres", e: "Eram feitas com pigmentos naturais." },
+            { q: "Modo de vida de quem não tem casa fixa:", a: ["Sedentário", "Nômade", "Turista", "Urbano"], c: "Nômade", e: "Eles viajavam atrás de comida." },
+            { q: "Principal descoberta do Paleolítico:", a: ["Internet", "Roda", "Fogo", "Papel"], c: "Fogo", e: "O fogo mudou a alimentação e proteção." },
+            { q: "Revolução que iniciou a agricultura:", a: ["Industrial", "Francesa", "Neolítica", "Verde"], c: "Neolítica", e: "O homem aprendeu a plantar." },
+            { q: "Material das ferramentas dessa era:", a: ["Aço", "Plástico", "Pedra Lascada", "Bronze"], c: "Pedra Lascada", e: "Por isso o nome Idade da Pedra." }
         ]
     },
-    "Idade Antiga (4000 a.C. — 476 d.C)": {
-        intro: "Curiosidade:No Egito Antigo, os gatos eram tão sagrados que matá-los era um crime punível com a morte",
+    "Idade Antiga": {
+        intro: "O Egito Antigo durou mais que quase todas as outras eras!",
         perguntas: [
-            { q: "1.As Pirâmides são de qual povo?", a: ["Chinês", "Egípcio", "Asteca", "Grego"], c: 1, e: "Eram túmulos monumentais para Faraós." },
-            { q: "2.Quem criou a escrita cuneiforme?", a: ["Gregos", "Sumérios", "Romanos", "Incas"], c: 1, e: "Sumérios foram pioneiros na escrita." },
-            { q: "3.A Democracia nasceu em qual cidade?", a: ["Roma", "Atenas", "Esparta", "Cairo"], c: 1, e: "Atenas foi o berço da participação política." },
-            { q: "4.Império que criou estradas na Europa:", a: ["Mongol", "Romano", "Viking", "Persa"], c: 1, e: "Roma conectou o mundo antigo." },
-            { q: "5.Civilizações nasceram perto de:", a: ["Desertos", "Rios", "Montanhas", "Gelo"], c: 1, e: "Rios como o Nilo eram vitais." }
+            { q: "Quem mandava no Egito?", a: ["Rei", "Presidente", "Faraó", "César"], c: "Faraó", e: "Eram vistos como deuses." },
+            { q: "Onde nasceu a Democracia?", a: ["Roma", "Esparta", "Atenas", "Egito"], c: "Atenas", e: "O povo debatia na praça." },
+            { q: "Língua oficial de Roma:", a: ["Inglês", "Latim", "Grego", "Italiano"], c: "Latim", e: "Deu origem ao Português." },
+            { q: "Escrita dos Sumérios:", a: ["Alfabeto", "Emojis", "Cuneiforme", "Morse"], c: "Cuneiforme", e: "Feita em argila." },
+            { q: "Rio principal do Egito:", a: ["Amazonas", "Nilo", "Tietê", "Ganges"], c: "Nilo", e: "Permitia a vida no deserto." }
         ]
     },
-    "Idade Médias: (476 d.C. – 1453 d.C)": {
-        intro: "Curiosidade:Foi nesta era que surgiram as primeiras universidades do mundo, como a de Bolonha e a de Paris.",
+    "Idade Média": {
+        intro: "Castelos e cavaleiros marcaram esta época.",
         perguntas: [
-            { q: "1.Qual era o sistema de organização social?", a: ["Capitalismo", "Feudalismo", "Socialismo", "Escambo"], c: 1, e: "O Feudalismo baseava-se na relação entre Senhores e Servos." },
-            { q: "2.Expedições militares para retomar Jerusalém:", a: ["Cruzadas", "Navegações", "Guerras", "Feiras"], c: 0, e: "As Cruzadas duraram séculos e mudaram o comércio." },
-            { q: "3.Qual doença dizimou 1/3 da Europa no séc. XIV?", a: ["Gripe", "Peste Negra", "Varíola", "Covid"], c: 1, e: "A Peste Negra foi transmitida por pulgas de ratos." },
-            { q: "4.Estilo de igrejas com vitrais e altura:", a: ["Românico", "Gótico", "Barroco", "Moderno"], c: 1, e: "O estilo Gótico buscava levar o olhar aos céus." },
-            { q: "5.Quem detinha maior poder na Europa Medieval?", a: ["Reis", "Igreja Católica", "Comerciantes", "Vikings"], c: 1, e: "A Igreja influenciava a política e educação." }
+            { q: "Sistema econômico da época:", a: ["Capitalismo", "Feudalismo", "Escambo", "Socialismo"], c: "Feudalismo", e: "Baseado na posse de terras." },
+            { q: "Principal instituição medieval:", a: ["Escola", "Igreja Católica", "Exército", "Prefeitura"], c: "Igreja Católica", e: "Detinha grande poder cultural." },
+            { q: "Guerreiros dos feudos:", a: ["Ninjas", "Samurais", "Cavaleiros", "Soldados"], c: "Cavaleiros", e: "Seguiam códigos de honra." },
+            { q: "Doença do século XIV:", a: ["Gripe", "Peste Negra", "Varíola", "Covid"], c: "Peste Negra", e: "Dizimou parte da Europa." },
+            { q: "Expedições religiosas:", a: ["Cruzadas", "Navegações", "Guerras", "Missões"], c: "Cruzadas", e: "Tentavam retomar a Terra Santa." }
         ]
     },
-    "Idade Moderna: (1453 d.C. – 1789 d.C)": {
-        intro: "Curiosidade:O café chegou à Europa nesta época e era inicialmente chamado de vinho da Arábia",
+    "Idade Moderna": {
+        intro: "A era das grandes navegações e invenções.",
         perguntas: [
-            { q: "1.Invenção que popularizou os livros:", a: ["Internet", "Prensa", "Rádio", "Papel"], c: 1, e: "A prensa permitiu que ideias circulassem rápido." },
-            { q: "2.Quem chegou à América em 1492?", a: ["Cabral", "Colombo", "Vasco", "Magalhães"], c: 1, e: "Colombo buscava as Índias, mas chegou ao Caribe." },
-            { q: "3.Movimento artístico que valorizava o homem:", a: ["Renascimento", "Realismo", "Barroco", "Gótico"], c: 0, e: "O Renascimento buscou inspiração na Grécia Antiga." },
-            { q: "4.Liderou a Reforma Protestante:", a: ["Lutero", "Da Vinci", "Rei Artur", "Papa"], c: 0, e: "Martinho Lutero questionou a Igreja Cristã." },
-            { q: "5.O regime de poder total do Rei era o:", a: ["Democracia", "Absolutismo", "República", "Anarquia"], c: 1, e: "O Rei era visto como representante de Deus." }
+            { q: "Invenção de Gutenberg:", a: ["Internet", "Prensa", "Rádio", "TV"], c: "Prensa", e: "Ajudou a espalhar livros." },
+            { q: "Movimento de Da Vinci:", a: ["Cubismo", "Barroco", "Renascimento", "Pop Art"], c: "Renascimento", e: "Valorizava a ciência e arte." },
+            { q: "Chegou à América em 1492:", a: ["Cabral", "Colombo", "Vasco da Gama", "Magalhães"], c: "Colombo", e: "Financiado pela Espanha." },
+            { q: "Teoria do Sol no centro:", a: ["Geocentrismo", "Heliocentrismo", "Terraplanismo", "Big Bang"], c: "Heliocentrismo", e: "Defendida por Galileu." },
+            { q: "Iniciou a Reforma Protestante:", a: ["Lutero", "Papa", "Rei", "Calvino"], c: "Lutero", e: "Questionou a Igreja na Alemanha." }
         ]
     },
-    "Idade Contemporânea: (1789 d.C. – Atualidade)": {
-        intro: "Curiosidade:O primeiro site da internet foi ao ar em 1991 e ainda pode ser acessado hoje.",
+    "Idade Contemporânea": {
+        intro: "A era das revoluções e da tecnologia.",
         perguntas: [
-            { q: "1.Revolução que deu fim ao Absolutismo na França:", a: ["Inglesa", "Francesa", "Industrial", "Russa"], c: 1, e: "A Revolução Francesa (1789) espalhou ideais de Liberdade." },
-            { q: "2.A troca de trabalho manual por máquinas foi a:", a: ["Revolução Digital", "Revolução Industrial", "Agrícola", "Verde"], c: 1, e: "A Revolução Industrial mudou as cidades." },
-            { q: "3.Queda de qual muro marcou o fim da Guerra Fria?", a: ["Muro de Berlim", "Muro da China", "Muro das Lamentações", "Muro de Gelo"], c: 0, e: "Simbolizou a unificação alemã." },
-            { q: "4.Invenção que revolucionou o fim do séc. XX:", a: ["TV", "Internet", "Telégrafo", "Jornal"], c: 1, e: "A internet conectou o mundo em tempo real." },
-            { q: "5.Principal desafio global do século XXI:", a: ["Guerra de Espadas", "Mudanças Climáticas", "Descobrir o Fogo", "Inventar a Roda"], c: 1, e: "O clima é a maior pauta científica atual." }
+            { q: "Início desta era (1789):", a: ["Rev. Industrial", "Rev. Francesa", "Guerra Fria", "Queda do Muro"], c: "Rev. Francesa", e: "Fim do Absolutismo." },
+            { q: "Invenção da Rev. Industrial:", a: ["Máquina a Vapor", "Espada", "Carruagem", "Arco"], c: "Máquina a Vapor", e: "Mudou a produção mundial." },
+            { q: "Disputa EUA x URSS:", a: ["1ª Guerra", "2ª Guerra", "Guerra Fria", "Guerra do Golfo"], c: "Guerra Fria", e: "Disputa ideológica e espacial." },
+            { q: "Queda do Muro de Berlim:", a: ["1945", "1989", "2000", "1991"], c: "1989", e: "Símbolo do fim da Guerra Fria." },
+            { q: "Regime da Rev. Francesa:", a: ["Democracia", "Monarquia Absoluta", "Império", "Anarquia"], c: "Monarquia Absoluta", e: "Poder total nos Reis." }
         ]
     }
 };
 
+// --- VARIÁVEIS DE CONTROLE ---
 let eras = Object.keys(gameDatabase);
-let eraIdx = 0, questIdx = 0, score = 0, playerName = "";
+let eraIdx = 0, questIdx = 0, score = 0, playerName = "", podeResponder = true;
+
+// --- FUNÇÃO PARA EMBARALHAR (ALGORITMO FISHER-YATES) ---
+function shuffle(array) {
+    for (let i = array.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [array[i], array[j]] = [array[j], array[i]];
+    }
+}
+
+// --- LÓGICA DO JOGO ---
 
 function startGame() {
-    const input = document.getElementById('player-name-input');
-    playerName = input.value.trim();
-    if (!playerName) return alert("Por favor, digite seu nome!");
+    playerName = document.getElementById('player-name-input').value.trim();
+    if (!playerName) return alert("Viajante, digite seu nome!");
+
+    // 1. Embaralha as Perguntas e Opções de cada Era
+    eras.forEach(e => {
+        shuffle(gameDatabase[e].perguntas); // Embaralha ordem das perguntas
+        gameDatabase[e].perguntas.forEach(p => shuffle(p.a)); // Embaralha as opções (A,B,C,D)
+    });
 
     document.getElementById('start-screen').classList.add('hidden');
-    document.querySelector('.content-wrapper').classList.remove('hidden');
-    document.getElementById('game-ui').classList.remove('hidden');
-    document.querySelector('.user-badge').innerText = `Viajante: ${playerName}`;
-    render();
+    const introOverlay = document.getElementById('intro-portal-overlay');
+    document.getElementById('welcome-message').innerText = `BEM-VINDO, ${playerName.toUpperCase()}!`;
+    
+    introOverlay.classList.remove('hidden');
+
+    setTimeout(() => {
+        document.querySelectorAll('.content-wrapper, #game-ui').forEach(el => el.classList.remove('hidden'));
+        document.querySelector('.user-badge').innerText = `VIAJANTE: ${playerName}`;
+        render();
+        setTimeout(() => introOverlay.classList.add('hidden'), 7000);
+    }, 4000);
 }
 
 function render() {
-    const nomeEra = eras[eraIdx];
-    const eraData = gameDatabase[nomeEra];
-    const pAtual = eraData.perguntas[questIdx];
-    const guia = document.getElementById('guide-text');
-    const sprite = document.getElementById('cronos-sprite');
-
-    sprite.style.filter = "drop-shadow(0 0 20px var(--blue))";
-
-    if (questIdx === 0) {
-        guia.innerText = eraData.intro;
-    } else {
-        guia.innerText = `Vamos lá, ${playerName}! Pergunta ${questIdx + 1} de 5.`;
-    }
-
-    document.getElementById('era-label').innerText = `ERA: ${nomeEra}`;
-    document.getElementById('era-title').innerText = nomeEra;
-    document.getElementById('question-text').innerText = pAtual.q;
+    podeResponder = false;
+    const eraNome = eras[eraIdx];
+    const dadosEra = gameDatabase[eraNome];
+    const p = dadosEra.perguntas[questIdx];
+    
+    // Atualiza os textos da interface
+    document.getElementById('era-label').innerText = `ERA: ${eraNome}`;
+    document.getElementById('era-title').innerText = eraNome;
+    document.getElementById('question-text').innerText = p.q;
+    document.getElementById('guide-text').innerText = questIdx === 0 ? dadosEra.intro : "Parabêns!!!! Sicronize a próxima Era";
+    
+    // Mostra a área da pergunta e esconde o feedback
     document.getElementById('question-area').classList.remove('hidden');
     document.getElementById('feedback-area').classList.add('hidden');
 
     const grid = document.getElementById('options-grid');
-    grid.innerHTML = "";
-    pAtual.a.forEach((opt, i) => {
+    grid.innerHTML = ""; // Limpa os botões anteriores
+    
+    // Cria os botões das alternativas embaralhadas
+    p.a.forEach((opt) => {
         const btn = document.createElement('button');
-        btn.className = 'btn-game option-btn';
+        btn.className = 'option-btn';
         btn.innerText = opt;
-        btn.onclick = () => verify(i);
+        btn.onclick = () => { if(podeResponder) verify(opt, p.c, p.e); };
         grid.appendChild(btn);
     });
+
+    // Pequeno delay para evitar cliques acidentais
+    setTimeout(() => { podeResponder = true; }, 800);
 }
 
-function verify(choice) {
-    const loader = document.getElementById('loader-overlay');
-    const guia = document.getElementById('guide-text');
-    const sprite = document.getElementById('cronos-sprite');
+function verify(escolha, correta, explicacao) {
+    const acerto = escolha === correta;
 
-    loader.classList.remove('hidden');
+    document.getElementById('question-area').classList.add('hidden');
+    document.getElementById('feedback-area').classList.remove('hidden');
+    
+    const feedbackTitle = document.getElementById('feedback-title');
+    feedbackTitle.innerText = acerto ? "✅ SENSACIONAL!" : "❌ QUASE...";
+    feedbackTitle.style.color = acerto ? "var(--success)" : "var(--error)";
+    
+    document.getElementById('feedback-explanation').innerText = explicacao;
 
-    setTimeout(() => {
-        loader.classList.add('hidden');
-        const eraData = gameDatabase[eras[eraIdx]];
-        const pAtual = eraData.perguntas[questIdx];
-        const correct = choice === pAtual.c;
-
-        document.getElementById('question-area').classList.add('hidden');
-        document.getElementById('feedback-area').classList.remove('hidden');
-        document.getElementById('feedback-title').innerText = correct ? "✅ EXCELENTE!" : "❌ QUASE...";
-        document.getElementById('feedback-explanation').innerText = pAtual.e;
-
-        if (correct) {
-            score += 4;
-            updateHUD();
-            guia.innerText = `Incrível, ${playerName}! Resposta correta!`;
-            sprite.style.filter = "drop-shadow(0 0 30px var(--success))";
-        } else {
-            guia.innerText = `Essa foi difícil, né? Aprender com o erro é parte da história!`;
-            sprite.style.filter = "drop-shadow(0 0 30px var(--error))";
-        }
-
-        document.getElementById('btn-next-action').innerText = (questIdx === 4) ? "CONCLUIR ERA ➔" : "PRÓXIMA PERGUNTA ➔";
-    }, 600);
+    if(acerto) {
+        score += 4; // 25 perguntas x 4 = 100%
+        document.getElementById('knowledge-percent').innerText = score + "%";
+        document.getElementById('xp-bar').style.width = score + "%";
+    }
+    
+    document.getElementById('btn-next-action').innerText = questIdx === 4 ? "MUDAR DE ERA ➔" : "PRÓXIMA PERGUNTA ➔";
 }
 
 function nextStep() {
-    const guia = document.getElementById('guide-text');
     questIdx++;
-
-    if (questIdx < gameDatabase[eras[eraIdx]].perguntas.length) {
+    if (questIdx < 5) {
         render();
     } else {
-        // PARABÉNS AO FINAL DA ERA
-        guia.innerText = `PARABÉNS, ${playerName}! Você dominou a ${eras[eraIdx]}!`;
-
         eraIdx++;
         questIdx = 0;
-
         if (eraIdx < eras.length) {
-            // Pequeno delay para ler o parabéns antes de renderizar a próxima era
-            setTimeout(render, 2500);
+            const transicao = document.getElementById('era-transition-overlay');
+            transicao.classList.remove('hidden');
+            setTimeout(() => {
+                render();
+                setTimeout(() => transicao.classList.add('hidden'), 2000);
+            }, 3000);
         } else {
-            finish();
+            // Tela de Finalização
+            document.getElementById('quiz-card').innerHTML = `
+                <h1 style="color:var(--gold); margin-bottom: 20px;">🏆 JORNADA COMPLETA!</h1>
+                <p style="font-size: 18px; margin-bottom: 20px;">Parabéns, ${playerName}! A linha do tempo está segura.</p>
+                <h2 style="color: var(--success); margin-bottom: 30px;">Sincronia Final: ${score}%</h2>
+                <button onclick="location.reload()" style="background:var(--gold); color:black; width:100%">REINICIAR</button>
+            `;
         }
     }
-}
-
-function updateHUD() {
-    document.getElementById('knowledge-percent').innerText = score + "%";
-    document.getElementById('xp-bar').style.width = score + "%";
-}
-
-function finish() {
-    document.getElementById('quiz-card').innerHTML = `
-        <h1 style="color:var(--gold)">🏆 MESTRE DO TEMPO!</h1>
-        <p style="margin:20px 0;">Jornada finalizada, ${playerName}. Sua sabedoria histórica final é de ${score}%.</p>
-        <button onclick="location.reload()" class="btn-game btn-start">REINICIAR EXPERIÊNCIA</button>
-    `;
-    document.getElementById('guide-text').innerText = `Missão cumprida! Você agora detém o conhecimento das eras.`;
 }

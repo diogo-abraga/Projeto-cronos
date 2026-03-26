@@ -1,80 +1,81 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cronos: Guardião do Tempo </title>
+    <title>Cronos: Guardião do Tempo</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+<div id="intro-portal-overlay" class="portal-overlay hidden">
+    <video autoplay muted loop playsinline class="tunnel-video">
+        <source src="./video/viajante start.mp4" type="video/mp4">
+    </video>
+    <div class="portal-content">
+        <h1 class="portal-title">Viajando para 4000a.C</h1>
+        <p id="welcome-message" class="portal-subtitle"></p>
+    </div>
+</div>
+
+<div id="era-transition-overlay" class="portal-overlay hidden">
+    <video autoplay muted loop playsinline class="tunnel-video">
+        <source src="./video/viajante eras.mp4" type="video/mp4">
+    </video>
+        <div class="portal-content">
+            <h1 class="portal-title">VIAJANDO NO TEMPO...</h1>
+            <p class="portal-subtitle">SINCRONIZANDO ÉPOCA</p>
+        </div>
+    </div>
 
     <header id="app-header">
         <div class="logo">CRONOS: GUARDIÃO DO TEMPO</div>
-        <div class="user-badge">Aguardando Viajante...</div>
+        <div class="user-badge">OFFLINE</div>
     </header>
 
     <div id="start-screen">
         <div class="start-card">
-            <h1>BEM-VINDO, VIAJANTE</h1>
-            <p>Insira seu nome para sincronizar<br> a sua linha do tempo:</p>
-            <input type="text" id="player-name-input" placeholder="Seu nome aqui..." autocomplete="off">
-            <button onclick="startGame()" class="btn-game">INICIAR MISSÃO</button>
+            <h1>BEM-VINDO</h1>
+            <p>Sincronize sua identidade:</p>
+            <input type="text" id="player-name-input" placeholder="Seu nome..." autocomplete="off">
+            <button onclick="startGame()" style="background: var(--success); color: #000; width: 100%; margin-top: 15px;">INICIAR MISSÃO</button>
         </div>
-    </div>
-
-    <div id="time-travel-overlay" class="hidden-travel">
-        <div class="portal-effect"></div>
-        <h1 id="travel-text">SALTANDO NO TEMPO...</h1>
     </div>
 
     <nav id="game-ui" class="hidden">
         <div class="hud-item">
-            <span id="era-label">CARREGANDO...</span>
-            <div class="xp-container">
-                <div id="xp-bar"></div>
-            </div>
+            <span id="era-label">ERA: ---</span>
+            <div class="xp-container"><div id="xp-bar"></div></div>
         </div>
-        <div class="hud-item">
-            <div class="circular-progress"><span id="knowledge-percent">0%</span></div>
-            <span class="label-hud">SABEDORIA</span>
+        <div class="hud-item" style="text-align: center;">
+            <span id="knowledge-percent" style="font-size: 20px; color: var(--gold); font-weight: bold;">0%</span>
+            <br><small>SABEDORIA</small>
         </div>
     </nav>
 
     <main class="content-wrapper hidden">
         <aside id="guide-sidebar">
             <div class="speech-bubble">
-                <div id="bncc-badge"> </strong></div><br>
-                <strong><p id="guide-text" >Carregando sistemas...</p></strong>
+                <p id="guide-text">Aguardando...</p>
             </div>
-            <img src="./img/avatar.png" id="cronos-sprite" alt="Avatar Cronos">
+            <img src="./img/avatar.png" id="cronos-sprite">
         </aside>
 
         <section id="quiz-container">
             <div id="quiz-card" class="card">
-                <div class="card-header">
-                    <h1 id="era-title">ERA</h1>
-                    <div id="level-dots"></div>
-                </div>
+                <h1 id="era-title" style="color: var(--gold); margin-bottom: 10px;">ERA</h1>
                 <div id="question-area">
-                    <p id="question-text"></p>
+                    <p id="question-text" style="font-size: 18px; margin-bottom: 20px;"></p>
                     <div id="options-grid"></div>
                 </div>
                 <div id="feedback-area" class="hidden">
-                    <h2 id="feedback-title"></h2>
-                    <p id="feedback-explanation"></p>
-                    <button onclick="nextStep()" class="btn-next">Continuar Jornada ➔</button>
+                    <h2 id="feedback-title" style="margin-bottom: 10px;"></h2>
+                    <p id="feedback-explanation" style="margin-bottom: 20px; line-height: 1.4;"></p>
+                    <button id="btn-next-action" onclick="nextStep()" style="background: var(--success); color: #000; width: 100%;">CONTINUAR ➔</button>
                 </div>
             </div>
         </section>
     </main>
 
-    <div id="loader-overlay" class="hidden">
-        <div class="spinner"></div>
-    </div>
-
     <script src="script.js"></script>
 </body>
-
 </html>

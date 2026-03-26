@@ -20,25 +20,66 @@ body {
     overflow: hidden;
 }
 
-button{
+/* --- ESTÉTICA DOS PORTAIS (FUNCIONALIDADE NOVA) --- */
+.portal-overlay {
+    position: fixed;
+    inset: 0;
+    background: #000;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.8s ease;
+}
+
+.portal-overlay:not(.hidden) {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.tunnel-gif {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.7;
+}
+
+.portal-content {
+    position: relative;
+    z-index: 10001;
+    text-align: center;
+}
+
+.portal-title {
+    color: var(--gold);
+    font-size: 2.5rem;
+    letter-spacing: 5px;
+    text-shadow: 0 0 20px black;
+}
+
+/* --- SEU CSS ORIGINAL RESTAURADO --- */
+button {
     border: none;
-    color:#2ecc71;
     padding: 15px 25px;
     border-radius: 12px;
     cursor: pointer;
     font-weight: bold;
     text-transform: uppercase;
     font-size: 14px;
-    transition: all 0.3s ease; /* Suaviza a subida e o brilho */
+    transition: all 0.3s ease;
     display: inline-block;
     text-align: center;
 }
-/* Header e Telas Iniciais */
+
 #app-header {
     background: #000;
     padding: 10px 40px;
     display: flex;
     justify-content: space-between;
+    align-items: center;
     border-bottom: 2px solid var(--blue);
 }
 
@@ -61,6 +102,16 @@ button{
     width: 400px;
 }
 
+.start-card h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    background: linear-gradient(180deg, var(--gold), #ffffff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
 #player-name-input {
     width: 100%;
     padding: 12px;
@@ -72,7 +123,6 @@ button{
     text-align: center;
 }
 
-/* Layout e HUD */
 .content-wrapper {
     display: flex;
     height: calc(100vh - 140px);
@@ -103,18 +153,6 @@ button{
     transition: 0.5s;
 }
 
-/* Guia e Card */
-#guide-sidebar {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-#quiz-container {
-    flex: 1.5;
-}
-
 .card {
     background: rgba(255, 255, 255, 0.05);
     padding: 30px;
@@ -138,11 +176,10 @@ button{
     cursor: pointer;
 }
 
-.option-btn:hover {
+.option-btn:hover:not(:disabled) {
     background: var(--blue);
 }
 
-/* Balão de fala */
 .speech-bubble {
     background: white;
     color: #222;
@@ -160,16 +197,6 @@ button{
     animation: float 4s infinite;
 }
 
-/* Utilitários */
-.hidden {
-    display: none !important;
-}
-
-.hidden-travel {
-    opacity: 0;
-    pointer-events: none;
-}
-
 @keyframes float {
 
     0%,
@@ -180,4 +207,8 @@ button{
     50% {
         transform: translateY(-20px);
     }
+}
+
+.hidden {
+    display: none !important;
 }
