@@ -1,0 +1,183 @@
+:root {
+    --gold: #ffcc00;
+    --blue: #2980b9;
+    --success: #2ecc71;
+    --error: #e74c3c;
+    --dark: #0a0c11;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: var(--dark);
+    color: white;
+    height: 100vh;
+    overflow: hidden;
+}
+
+button{
+    border: none;
+    color:#2ecc71;
+    padding: 15px 25px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+    transition: all 0.3s ease; /* Suaviza a subida e o brilho */
+    display: inline-block;
+    text-align: center;
+}
+/* Header e Telas Iniciais */
+#app-header {
+    background: #000;
+    padding: 10px 40px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid var(--blue);
+}
+
+#start-screen {
+    position: fixed;
+    inset: 0;
+    background: var(--dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.start-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid var(--blue);
+    text-align: center;
+    width: 400px;
+}
+
+#player-name-input {
+    width: 100%;
+    padding: 12px;
+    margin: 20px 0;
+    border-radius: 8px;
+    border: 1px solid #444;
+    background: #1a1a1a;
+    color: white;
+    text-align: center;
+}
+
+/* Layout e HUD */
+.content-wrapper {
+    display: flex;
+    height: calc(100vh - 140px);
+    align-items: center;
+    justify-content: center;
+    padding: 0 50px;
+    gap: 40px;
+}
+
+#game-ui {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.xp-container {
+    width: 200px;
+    height: 10px;
+    background: #222;
+    border-radius: 5px;
+}
+
+#xp-bar {
+    height: 100%;
+    background: var(--gold);
+    width: 0%;
+    transition: 0.5s;
+}
+
+/* Guia e Card */
+#guide-sidebar {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#quiz-container {
+    flex: 1.5;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid #333;
+}
+
+#options-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.option-btn {
+    background: #1a1a1a;
+    color: white;
+    border: 1px solid #444;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.option-btn:hover {
+    background: var(--blue);
+}
+
+/* Balão de fala */
+.speech-bubble {
+    background: white;
+    color: #222;
+    padding: 20px;
+    border-radius: 15px;
+    width: 300px;
+    margin-bottom: 20px;
+    position: relative;
+    border: 3px solid var(--blue);
+}
+
+#cronos-sprite {
+    width: 350px;
+    filter: drop-shadow(0 0 20px var(--blue));
+    animation: float 4s infinite;
+}
+
+/* Utilitários */
+.hidden {
+    display: none !important;
+}
+
+.hidden-travel {
+    opacity: 0;
+    pointer-events: none;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
